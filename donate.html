@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Support Kitaplarla Umut with a financial donation. Your gift helps us buy books and build classroom libraries across Turkey.">
+  <title>Donate · Kitaplarla Umut</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css?v=2">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect fill='%231A1A1A' width='100' height='100'/><text x='50' y='68' text-anchor='middle' fill='%23FAF9F7' font-family='Georgia' font-size='52' font-style='italic'>K</text></svg>">
+</head>
+<body data-page="donate">
+  <a class="skip-link" href="#main" data-i18n="skip">Skip to content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="index.html" data-i18n-aria="logoAria">
+        <span class="logo-name"><span class="logo-kitap">Kitaplarla</span> <span class="logo-umut">Umut</span></span>
+        <span class="logo-tag" data-i18n="logoTag">Literacy Initiative</span>
+      </a>
+
+      <div class="header-right header-right--donate">
+        <div class="lang-switch" role="group" aria-label="Language">
+          <button type="button" class="lang-btn is-active" data-lang="en" aria-pressed="true">EN</button>
+          <button type="button" class="lang-btn" data-lang="tr" aria-pressed="false">TR</button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main id="main" class="donate-page">
+    <div class="container donate-layout">
+      <header class="donate-head">
+        <p class="eyebrow" data-i18n="donate.eyebrow">Financial donation</p>
+        <h1 data-i18n="donate.title">Give today.</h1>
+        <p class="donate-lead" data-i18n="donate.lead">
+          Your gift helps us buy books, cover shipping, and build classroom libraries for children across Turkey.
+        </p>
+      </header>
+
+      <div class="donate-card">
+        <div id="donate-widget" class="donate-widget" aria-live="polite"></div>
+
+        <div id="donate-checkout-wrap" class="donate-checkout" hidden>
+          <a id="donate-checkout" class="btn btn-accent btn-lg" href="#" data-i18n="donate.checkoutBtn">Continue to secure checkout</a>
+          <p class="donate-secure" data-i18n="donate.secure">Payments are processed securely. You can choose your amount on the next step.</p>
+        </div>
+
+        <div id="donate-fallback" class="donate-fallback" hidden>
+          <p data-i18n="donate.fallback">Online donations are being set up. Email us if you'd like to give in the meantime.</p>
+          <a class="btn btn-accent" data-email-link href="mailto:info@kitaplarlaumut.com" data-i18n="donate.fallbackEmail">Email us to donate</a>
+        </div>
+      </div>
+
+      <p class="donate-back">
+        <a class="link-underline" href="index.html#get-involved" data-i18n="donate.back">← Back to all ways to support</a>
+      </p>
+    </div>
+  </main>
+
+  <footer class="site-footer site-footer--compact">
+    <div class="container footer-layout">
+      <p class="footer-copy" data-i18n="footer.copy">&copy; 2026 Kitaplarla Umut. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="site-config.js"></script>
+  <script src="script.js?v=2"></script>
+</body>
+</html>
